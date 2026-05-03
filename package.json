@@ -1,0 +1,15 @@
+{
+  "name": "crm-mini-api",
+  "version": "1.0.0",
+  "description": "CRM Mini API for Cloudflare Workers with embedded XML database",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
